@@ -21,7 +21,6 @@ namespace SharpPhone
             btnAdd = new Button();
             btnEdit = new Button();
             btnDelete = new Button();
-            this.lblStock = new Label();
             lsbstock = new ListBox();
             SuspendLayout();
             // 
@@ -33,6 +32,7 @@ namespace SharpPhone
             btnAdd.TabIndex = 0;
             btnAdd.Text = "+";
             btnAdd.UseVisualStyleBackColor = true;
+            btnAdd.Click += btnAdd_Click;
             // 
             // btnEdit
             // 
@@ -42,6 +42,7 @@ namespace SharpPhone
             btnEdit.TabIndex = 1;
             btnEdit.Text = "Edit";
             btnEdit.UseVisualStyleBackColor = true;
+            btnEdit.Click += btnEdit_Click;
             // 
             // btnDelete
             // 
@@ -51,16 +52,6 @@ namespace SharpPhone
             btnDelete.TabIndex = 2;
             btnDelete.Text = "Delete";
             btnDelete.UseVisualStyleBackColor = true;
-            // 
-            // lblStock
-            // 
-            this.lblStock.AutoSize = true;
-            this.lblStock.Location = new Point(379, 9);
-            this.lblStock.Name = "lblStock";
-            this.lblStock.Size = new Size(95, 32);
-            this.lblStock.TabIndex = 3;
-            this.lblStock.Text = "Storage";
-            this.lblStock.Click += this.label1_Click;
             // 
             // lsbstock
             // 
@@ -74,14 +65,12 @@ namespace SharpPhone
             // 
             ClientSize = new Size(1110, 721);
             Controls.Add(lsbstock);
-            Controls.Add(this.lblStock);
             Controls.Add(btnDelete);
             Controls.Add(btnEdit);
             Controls.Add(btnAdd);
             Name = "frmMain";
             Load += frmMain_Load;
             ResumeLayout(false);
-            PerformLayout();
 
         }
 
@@ -94,6 +83,16 @@ namespace SharpPhone
         private ListBox lsbstock;
 
         private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnEdit_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnAdd_Click(object sender, EventArgs e)
         {
 
         }
